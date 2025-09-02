@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-color: #05636d;
+  --secondary-color: #f0f0f0;
+  --background-color: #f8f9fa;
+  --border-color: #e0e0e0;
+  --link-color: #05636d;
+  --link-hover-color: #034f5f;
+  --light-color: #ecf0f1;
+  --dark-color: #2c3e50;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--dark-color);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, var(--primary-color) 0%, #0891b2 50%, var(--link-hover-color) 100%);
+}
+
+.glass-effect {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.card-shadow {
+  box-shadow: 0 10px 25px rgba(5, 99, 109, 0.1);
+}
+
+.upload-zone {
+  border: 2px dashed var(--border-color);
+  transition: all 0.3s ease;
+}
+
+.upload-zone:hover {
+  border-color: var(--primary-color);
+  background-color: rgba(5, 99, 109, 0.05);
+}
+
+.upload-zone.drag-over {
+  border-color: var(--primary-color);
+  background-color: rgba(5, 99, 109, 0.1);
+}
